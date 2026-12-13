@@ -150,7 +150,7 @@ S2=page(f'''<div class="c" style="top:264px;font-family:PF;font-weight:700;font-
 
 S3=page(f'''<div style="position:absolute;left:325px;top:292px;width:430px;height:560px;border:4px solid {GOLD};border-radius:215px 215px 20px 20px;padding:10px;box-shadow:0 18px 40px rgba(0,18,49,.16)"><div style="width:100%;height:100%;border-radius:202px 202px 12px 12px;overflow:hidden;background:url(owner.jpg) center 22%/cover"></div></div>
 <div class="c" style="top:884px;font-family:PF;font-weight:700;font-size:54px;line-height:1.18;color:{NAVY}">Secure their future with<br>the right guidance.</div>
-<div class="c" style="top:1048px;font-weight:700;font-size:30px;color:{NAVY};letter-spacing:1px">Ram Vijay Nanekar <span style="color:{GOLD}">|</span> Financial Advisor</div>''')
+<div class="c" style="top:1048px;font-weight:700;font-size:30px;color:{NAVY};letter-spacing:1px">Ram Vijay Nanekar <span style="color:{GOLD}">|</span> Certified Finance Advisor</div>''')
 
 async def main():
     async with async_playwright() as p:

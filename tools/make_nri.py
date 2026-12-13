@@ -49,7 +49,7 @@ S2 = page('''
 S3 = page('''
 <div style="position:absolute;left:310px;top:330px;width:460px;height:540px;border:4px solid #CE8603;border-radius:230px 230px 18px 18px;padding:10px"><div style="width:100%;height:100%;border-radius:220px 220px 10px 10px;overflow:hidden;background:url(owner.jpg) center 22%/cover"></div></div>
 <div class="c" style="top:905px;font-family:PF;font-weight:700;font-size:54px;line-height:1.15;color:#001231">NRI Solutions,<br>planned with care.</div>
-<div class="c" style="top:1060px;font-weight:700;font-size:30px;color:#001231;letter-spacing:1px">Ram Vijay Nanekar <span style="color:#CE8603">|</span> Financial Advisor</div>''')
+<div class="c" style="top:1060px;font-weight:700;font-size:30px;color:#001231;letter-spacing:1px">Ram Vijay Nanekar <span style="color:#CE8603">|</span> Certified Finance Advisor</div>''')
 
 async def main():
     async with async_playwright() as p:
