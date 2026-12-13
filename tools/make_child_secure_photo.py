@@ -48,7 +48,7 @@ S3=page(f'''<div class="h" style="top:246px;font-family:PF;font-size:76px;line-h
 <div class="a" style="left:440px;top:496px;width:576px;height:712px;border:2px solid {G};border-radius:300px 300px 0 0;border-bottom:0;padding:14px 14px 0"><div style="width:100%;height:100%;border-radius:286px 286px 0 0;background:url(owner.jpg) center 20%/cover"></div></div>
 <div class="bar" style="top:930px"></div>
 <div class="a" style="left:64px;top:962px;font-family:PF;font-size:50px;line-height:1.2">Ram Vijay<br>Nanekar</div>
-<div class="a" style="left:64px;top:1100px;font-weight:600;font-size:26px;letter-spacing:2px;color:{G}">Financial Advisor</div>''')
+<div class="a" style="left:64px;top:1100px;font-weight:600;font-size:25px;letter-spacing:.2px;color:{G}">Certified Finance Advisor</div>''')
 
 async def main():
     async with async_playwright() as p:
