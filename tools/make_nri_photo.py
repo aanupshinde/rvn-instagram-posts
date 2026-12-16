@@ -17,7 +17,7 @@ CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;font-family:M;color:#001231}
 div,img{position:absolute}
-.logo{top:30px;left:350px;width:380px;z-index:5}
+.logo{top:29px;left:47px;width:266px;z-index:5}  /* visible logo 250x101 px at x=56, y=41; owner rule 2026-12-16: small, always left */
 .c{left:0;right:0;text-align:center;z-index:3}
 .pf{font-family:PF;font-weight:700}
 .bar{left:496px;width:88px;height:5px;background:#CE8603;z-index:3}
