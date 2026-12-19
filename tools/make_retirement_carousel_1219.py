@@ -1,4 +1,4 @@
-"""Retirement Planning 3-slide carousel (2026-12-19), approved wording only.
+"""Retirement Planning 5-slide carousel (2026-12-19), approved wording only.
 Logo small top-left on all slides; footer + disclaimer + owner photo + CTA on last slide only (owner rule 2026-12-18).
 Usage: python3 make_retirement_carousel_1219.py BUILD_DIR (logo.png, owner.jpg, pf700/nd500/nd700/m500/m600/m700 .woff2)"""
 import asyncio, sys, os
@@ -30,7 +30,7 @@ body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:#f
 """
 RULE='<svg class="rule" style="top:%dpx" viewBox="0 0 600 20"><line x1="0" y1="10" x2="270" y2="10" stroke="#CE8603" stroke-width="3"/><line x1="330" y1="10" x2="600" y2="10" stroke="#CE8603" stroke-width="3"/><polygon points="300,0 312,10 300,20 288,10" fill="#CE8603"/></svg>'
 SWIRL='<svg style="position:absolute;inset:0" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none"><g stroke="#CE8603" stroke-opacity=".28" stroke-width="1.5"><path d="M-40 520 C 180 380 260 700 120 900"/><path d="M-40 560 C 200 420 280 720 140 940"/><path d="M-40 600 C 220 460 300 740 160 980"/><path d="M1120 300 C 900 380 860 560 1000 700"/><path d="M1120 340 C 920 420 880 580 1020 740"/></g></svg>'
-def prog(n): return '<div class="prog">'+''.join(f'<i class="{"on" if k==n else ""}"></i>' for k in range(1,4))+'</div>'
+def prog(n): return '<div class="prog">'+''.join(f'<i class="{"on" if k==n else ""}"></i>' for k in range(1,6))+'</div>'
 def page(body,n,foot=False):
     f=('<div class="foot"><div class="p">7744009984 &nbsp;|&nbsp; 9922894894</div><div class="w">www.rvnassociate.in</div>'
        '<div class="d">Mutual fund investments are subject to market risks. Read all scheme related documents carefully.</div></div>') if foot else ''
@@ -45,21 +45,25 @@ def hero(top): return f"""<svg style="position:absolute;left:140px;top:{top}px" 
 <path d="M0 380 L0 330 C 140 270 260 320 400 320 C 540 320 660 270 800 330 L800 380Z" fill="url(#h1)"/>
 <path d="M360 380 C 380 350 430 340 400 322 C 380 312 420 300 440 300" stroke="#E0A63A" stroke-width="7" fill="none" stroke-linecap="round"/>
 </svg>"""
-S1=page(f'''<div class="eye" style="top:215px">SECURE TODAY . PROSPER TOMORROW</div>'''.replace('SECURE TODAY . PROSPER TOMORROW','') +
-f'''<div class="c" style="top:250px;font-family:PF;font-weight:700;font-size:140px;line-height:1.05">Retirement<br>Planning</div>'''+(RULE%560)+f'''
+S1=page(f'''<div class="c" style="top:250px;font-family:PF;font-weight:700;font-size:140px;line-height:1.05">Retirement<br>Planning</div>'''+(RULE%560)+f'''
 <div class="c" style="top:620px;font-weight:500;font-size:42px;line-height:1.4;padding:0 120px">A calm retirement starts with<br>a plan made today.</div>'''+hero(900),1)
 S2=page(f'''<div class="eye" style="top:240px">RETIREMENT PLANNING</div>'''+(RULE%300)+f'''
-<div class="c" style="top:360px;font-family:ND;font-weight:700;font-size:68px;line-height:1.55">रिटायरमेंट के बाद भी<br>सुकून से जीने के लिए<br><span style="color:{G}">आज से योजना बनाएं।</span></div>'''+hero(900),2)
-S3=page(f'''<div class="abs" style="left:300px;top:150px;width:480px;height:520px;border-radius:240px 240px 36px 36px;background:linear-gradient(155deg,{NV},{N});box-shadow:0 36px 70px rgba(0,18,49,.28)"></div>
+<div class="c" style="top:380px;font-family:ND;font-weight:700;font-size:78px;line-height:1.6">रिटायरमेंट के बाद भी<br>सुकून से जीने के लिए</div>'''+hero(900),2)
+S3=page(f'''<div class="eye" style="top:240px">RETIREMENT PLANNING</div>'''+(RULE%300)+f'''
+<div class="abs" style="left:110px;top:380px;width:860px;height:300px;border-radius:40px;background:linear-gradient(155deg,{NV},{N});box-shadow:0 36px 70px rgba(0,18,49,.28);border:3px solid {G}"></div>
+<div class="c" style="top:420px;font-family:ND;font-weight:700;font-size:92px;line-height:1.5;color:#F2C45A">आज से<br>योजना बनाएं।</div>'''+hero(900),3)
+S4=page(f'''<div class="eye" style="top:240px">RETIREMENT PLANNING</div>'''+(RULE%300)+f'''
+<div class="c" style="top:370px;font-family:PF;font-weight:700;font-size:84px;line-height:1.25;padding:0 90px">A calm retirement<br>starts with <span style="color:{G}">a plan<br>made today.</span></div>'''+hero(900),4)
+S5=page(f'''<div class="abs" style="left:300px;top:150px;width:480px;height:520px;border-radius:240px 240px 36px 36px;background:linear-gradient(155deg,{NV},{N});box-shadow:0 36px 70px rgba(0,18,49,.28)"></div>
 <div class="abs" style="left:330px;top:180px;width:420px;height:470px;border:4px solid {G};border-radius:210px 210px 22px 22px;padding:10px"><div style="width:100%;height:100%;border-radius:200px 200px 14px 14px;overflow:hidden;background:url(owner.jpg) center 12%/cover"></div></div>
 <div class="c" style="top:705px;font-family:PF;font-weight:700;font-size:50px">Ram Vijay Nanekar</div>
 <div class="c" style="top:775px;font-weight:700;font-size:23px;letter-spacing:4px;color:{G}">CERTIFIED FINANCIAL ADVISOR</div>
-<div class="c" style="top:850px;font-family:PF;font-weight:700;font-size:62px;line-height:1.2">Talk to us about your<br><span style="color:{G}">retirement goals.</span></div>''',3,foot=True)
+<div class="c" style="top:850px;font-family:PF;font-weight:700;font-size:62px;line-height:1.2">Talk to us about your<br><span style="color:{G}">retirement goals.</span></div>''',5,foot=True)
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files'])
         pg=await b.new_page(viewport={'width':1080,'height':1350})
-        for i,h in enumerate([S1,S2,S3],1):
+        for i,h in enumerate([S1,S2,S3,S4,S5],1):
             open(f'{B}/s{i}.html','w').write(h)
             await pg.goto(f'file://{B}/s{i}.html'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(700)
             await pg.screenshot(path=f'{B}/slide{i}.png')
