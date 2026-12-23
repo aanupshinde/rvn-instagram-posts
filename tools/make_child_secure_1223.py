@@ -51,7 +51,7 @@ def photo(src, top, h, pos, fade_from=70):
 # ---- Slide 1: father and daughter at school gate + approved hook
 S1 = page(photo('p1.png', 150, 700, '0 -300px', 76) + f'''
 <div class="eye" style="top:860px">CHILD SECURE</div>
-<div class="abs" style="left:90px;top:895px;font-family:ND;font-weight:700;font-size:60px;line-height:1.45;width:900px">बच्चों की पढ़ाई का खर्च<br>बढ़ रहा है,<br><span style="color:{G}">प्लानिंग कब शुरू करेंगे?</span></div>
+<div class="abs" style="left:90px;top:895px;font-family:ND;font-weight:700;font-size:60px;line-height:1.45;width:900px">नए साल से पहले,<br>बच्चों की पढ़ाई का<br><span style="color:{G}">लक्ष्य तय करें।</span></div>
 <div class="pill" style="left:90px;top:1200px">Plan today for your child's education and dreams.</div>''', 1)
 
 # ---- Slide 2: mother and son in library + approved Hindi line
@@ -85,7 +85,7 @@ S5 = page(f'''<div class="eye" style="top:200px">MEET YOUR ADVISOR</div>
 # ---- Story 1080x1920 (slide 1 idea; key content inside the Story safe zone)
 ST = page(photo('p1.png', 260, 1000, '0 -230px', 80) + f'''
 <div class="eye" style="top:1230px">CHILD SECURE</div>
-<div class="abs" style="left:90px;top:1272px;font-family:ND;font-weight:700;font-size:64px;line-height:1.45;width:900px">बच्चों की पढ़ाई का खर्च<br>बढ़ रहा है,<br><span style="color:{G}">प्लानिंग कब शुरू करेंगे?</span></div>
+<div class="abs" style="left:90px;top:1272px;font-family:ND;font-weight:700;font-size:64px;line-height:1.45;width:900px">नए साल से पहले,<br>बच्चों की पढ़ाई का<br><span style="color:{G}">लक्ष्य तय करें।</span></div>
 <div class="pill" style="left:90px;top:1620px">Plan today for your child's education and dreams.</div>''', None, h=1920, story=True)
 
 async def main():
